@@ -12,6 +12,17 @@
 ![pngegg(7)](https://user-images.githubusercontent.com/64041947/219462063-1a03bc5a-35f4-444d-b2b2-39c1702d00b0.png)
 ![pngegg(8)](https://user-images.githubusercontent.com/64041947/219462075-094fa859-581e-4d38-8e72-d44a3aac4568.png)
 ![pngegg(13)](https://user-images.githubusercontent.com/64041947/219462086-9602de9b-f816-4b01-87aa-64da68abba3b.png)
+![pngegg(16)](https://user-images.githubusercontent.com/64041947/219471153-99f189d5-bd2b-4964-bf55-eba41fe2452f.png)
+![pngegg(17)](https://user-images.githubusercontent.com/64041947/219471159-00fb0ead-4cf7-4b9b-9647-35924e0e4fce.png)
+![pngegg(18)](https://user-images.githubusercontent.com/64041947/219471175-71e04aeb-bb80-4ea3-ac7b-aeb019a54026.png)
+![pngegg(19)](https://user-images.githubusercontent.com/64041947/219471180-d2fa11d6-3427-404d-98c9-0b12311725d3.png)
+![pngegg(20)](https://user-images.githubusercontent.com/64041947/219471182-18bc901d-2794-42bf-a59c-6be9f7725e2e.png)
+![pngegg(21)](https://user-images.githubusercontent.com/64041947/219471185-db02946b-e53b-402f-89d5-0858a3893b13.png)
+![pngegg(22)](https://user-images.githubusercontent.com/64041947/219471187-ae0403c3-34d6-452e-b567-9587553fceec.png)
+![pngegg(23)](https://user-images.githubusercontent.com/64041947/219471190-8a241f66-9e43-4da0-b274-f885043c7f76.png)
+![pngegg(24)](https://user-images.githubusercontent.com/64041947/219471195-003a61b0-2949-4f22-86a1-edb4925dc7be.png)
+![pngegg(25)](https://user-images.githubusercontent.com/64041947/219471197-96c32257-e23a-44a6-aeca-b8e33248c9cc.png)
+![pngegg(26)](https://user-images.githubusercontent.com/64041947/219471199-990258b9-f505-40b4-be07-9a41231f7d71.png)
 
 Happy Mickey
 ![Happy Mickey Mouse](https://user-images.githubusercontent.com/124623575/219463927-c4267f00-f2ab-44d3-9681-83765b744ed3.png)
@@ -58,3 +69,4 @@ Metal Screw
 
 Metal Spring
 ![Metal Spring](https://user-images.githubusercontent.com/124623575/219467124-1bdb3d8e-f78b-46fb-90a1-cbb44724484e.png)
+
