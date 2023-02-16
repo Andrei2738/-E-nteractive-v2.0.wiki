@@ -38,6 +38,23 @@ Trashcan for Plastic
 ![Trashcan for Plastic](https://user-images.githubusercontent.com/124623575/219464381-f0891715-8b46-4e98-838d-76d85e360a0e.png)
 Trashcan for Paper
 ![Trashcan Paper](https://user-images.githubusercontent.com/124623575/219464416-162e6e6c-1a81-45b9-882b-51a43f0edb59.png)
-Trashcan for
+Trashcan for  Metal
 ![Trashcan for Metal](https://user-images.githubusercontent.com/124623575/219464473-90b34932-0a00-4075-9e34-7e8ff4b63026.png)
- Metal
+
+Crumpled Paper
+![Crumpled Paper](https://user-images.githubusercontent.com/124623575/219466893-7ccb3aa8-06b2-4538-8123-0f4445d38047.png)
+
+Milk Carton
+![Milk Carton](https://user-images.githubusercontent.com/124623575/219466946-2426bddc-aa94-48fe-839e-9fddb4f20ab0.png)
+
+Plastic Straw
+![Plastic Straw](https://user-images.githubusercontent.com/124623575/219466989-589df484-4965-46d3-86e7-ea0f6f8edbf1.png)
+
+Plastic Bottle
+![Plastic Bottle](https://user-images.githubusercontent.com/124623575/219467049-27eae301-7154-4051-8342-3af2b5b96a1b.png)
+
+Metal Screw
+![Metal Screw](https://user-images.githubusercontent.com/124623575/219467088-ae8e4651-5edf-4b79-b1fb-27d527ae665a.png)
+
+Metal Spring
+![Metal Spring](https://user-images.githubusercontent.com/124623575/219467124-1bdb3d8e-f78b-46fb-90a1-cbb44724484e.png)
