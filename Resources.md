@@ -12,3 +12,32 @@
 ![pngegg(7)](https://user-images.githubusercontent.com/64041947/219462063-1a03bc5a-35f4-444d-b2b2-39c1702d00b0.png)
 ![pngegg(8)](https://user-images.githubusercontent.com/64041947/219462075-094fa859-581e-4d38-8e72-d44a3aac4568.png)
 ![pngegg(13)](https://user-images.githubusercontent.com/64041947/219462086-9602de9b-f816-4b01-87aa-64da68abba3b.png)
+
+Happy Mickey
+![Happy Mickey Mouse](https://user-images.githubusercontent.com/124623575/219463927-c4267f00-f2ab-44d3-9681-83765b744ed3.png)
+Sad Mickey
+![Sad Mickey Mouse](https://user-images.githubusercontent.com/124623575/219463981-e38a2d01-5a3f-4f11-9eec-6f388a8937b0.png)
+Angry Mickey
+![Angry Mickey Mouse](https://user-images.githubusercontent.com/124623575/219464019-585c6e46-ffce-46be-ab3f-9fab2369a1cf.png)
+
+Happy Rapunzel
+![Happy Rapunzel](https://user-images.githubusercontent.com/124623575/219464069-5aca7bbe-1082-4d09-815c-f6439e6b5368.png)
+Sad Rapunzel
+![Sad Rapunzel](https://user-images.githubusercontent.com/124623575/219464116-13841937-400a-4643-93c9-bc155bf57937.png)
+Angry Rapunzel
+![Angry Rapunzel](https://user-images.githubusercontent.com/124623575/219464147-1222a39c-e111-48ed-906f-ce43cfbd2b66.png)
+
+Happy Pikachu
+![Happy Pikachu](https://user-images.githubusercontent.com/124623575/219464204-c5661775-dac8-4bb7-86ea-422233bace9c.png)
+Sad Pikachu
+![Sad Pikachu](https://user-images.githubusercontent.com/124623575/219464245-9805c3ad-f53f-4924-aa33-687e8fd8de2c.png)
+Angry Pikachu
+![Angry Pikachu](https://user-images.githubusercontent.com/124623575/219464273-fb84921e-bdc3-4845-a78f-a90ccbb2d4dd.png)
+
+Trashcan for Plastic
+![Trashcan for Plastic](https://user-images.githubusercontent.com/124623575/219464381-f0891715-8b46-4e98-838d-76d85e360a0e.png)
+Trashcan for Paper
+![Trashcan Paper](https://user-images.githubusercontent.com/124623575/219464416-162e6e6c-1a81-45b9-882b-51a43f0edb59.png)
+Trashcan for
+![Trashcan for Metal](https://user-images.githubusercontent.com/124623575/219464473-90b34932-0a00-4075-9e34-7e8ff4b63026.png)
+ Metal
