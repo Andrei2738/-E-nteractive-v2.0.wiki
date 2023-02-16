@@ -1,4 +1,5 @@
-`.BUTTON_VOG {
+```
+.BUTTON_VOG {
    background: #3D94F6;
    background-image: -webkit-linear-gradient(top, #3D94F6, #1E62D0);
    background-image: -moz-linear-gradient(top, #3D94F6, #1E62D0);
@@ -22,4 +23,5 @@
    display: inline-block;
    cursor: pointer;
    text-align: center;
-}`
+}
+```
