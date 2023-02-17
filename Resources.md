@@ -17,9 +17,9 @@
 ![pngegg(6)](https://user-images.githubusercontent.com/64041947/219462054-84e8c2f2-496e-4a6d-b570-974c42a0920b.png)
 ## Cheeky sun
 ![pngegg(7)](https://user-images.githubusercontent.com/64041947/219462063-1a03bc5a-35f4-444d-b2b2-39c1702d00b0.png)
-## 
+## Math
 ![pngegg(8)](https://user-images.githubusercontent.com/64041947/219462075-094fa859-581e-4d38-8e72-d44a3aac4568.png)
-![pngegg(13)](https://user-images.githubusercontent.com/64041947/219462086-9602de9b-f816-4b01-87aa-64da68abba3b.png)
+## Mars
 ![pngegg(16)](https://user-images.githubusercontent.com/64041947/219471153-99f189d5-bd2b-4964-bf55-eba41fe2452f.png)
 ![pngegg(17)](https://user-images.githubusercontent.com/64041947/219471159-00fb0ead-4cf7-4b9b-9647-35924e0e4fce.png)
 ![pngegg(18)](https://user-images.githubusercontent.com/64041947/219471175-71e04aeb-bb80-4ea3-ac7b-aeb019a54026.png)
