@@ -47,7 +47,7 @@ Happy Mickey
 
 
 Sad Mickey
-![Sad Mickey Mouse](https://user-images.githubusercontent.com/124623575/219463981-e38a2d01-5a3f-4f11-9eec-6f388a8937b0.png)
+
 Angry Mickey
 ![Angry Mickey Mouse](https://user-images.githubusercontent.com/124623575/219464019-585c6e46-ffce-46be-ab3f-9fab2369a1cf.png)
 
