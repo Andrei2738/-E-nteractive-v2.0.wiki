@@ -35,8 +35,11 @@
 ![pngegg(22)](https://user-images.githubusercontent.com/64041947/219471187-ae0403c3-34d6-452e-b567-9587553fceec.png)
 ## Jupiter
 ![pngegg(23)](https://user-images.githubusercontent.com/64041947/219471190-8a241f66-9e43-4da0-b274-f885043c7f76.png)
+## Pluto
 ![pngegg(24)](https://user-images.githubusercontent.com/64041947/219471195-003a61b0-2949-4f22-86a1-edb4925dc7be.png)
+## Neptune
 ![pngegg(25)](https://user-images.githubusercontent.com/64041947/219471197-96c32257-e23a-44a6-aeca-b8e33248c9cc.png)
+## Mercury
 ![pngegg(26)](https://user-images.githubusercontent.com/64041947/219471199-990258b9-f505-40b4-be07-9a41231f7d71.png)
 
 Happy Mickey
