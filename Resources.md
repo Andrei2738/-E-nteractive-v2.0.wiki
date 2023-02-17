@@ -1,13 +1,13 @@
 → **upload image with flask:** https://pythonbasics.org/flask-upload-file/
 
 → **create a simple controllable element with javascript:** https://www.fwait.com/how-to-move-an-object-with-arrow-keys-in-javascript/
-## Front page pic kids
+## FRONT PAGE kids
 ![pngegg](https://user-images.githubusercontent.com/64041947/219461991-9d45bf3e-8cf5-47de-bd8c-82fec73cb120.png)
-## MIckey Mouse
+## FRONT PAGE Mickey Mouse
 ![pngegg(9)](https://user-images.githubusercontent.com/64041947/219462008-08d92e38-05bf-421b-bd8a-14381e5b4ce4.png)
-## Rapunzel
+## FRONT PAGE Rapunzel
 ![pngegg(10)](https://user-images.githubusercontent.com/64041947/219462019-94282b10-6b8a-4bbf-bff9-7e7d3b542ed6.png)
-## Pikachu
+## FRONT PAGE Pikachu
 ![pngegg(11)](https://user-images.githubusercontent.com/64041947/219462024-811c1232-261a-4cb6-a842-23442456dd47.png)
 ## Pikachu 2
 ![pngegg(12)](https://user-images.githubusercontent.com/64041947/219462031-015f6936-a8b8-4db9-9733-75953d733108.png)
