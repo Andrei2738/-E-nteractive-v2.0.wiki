@@ -21,8 +21,11 @@
 ![pngegg(8)](https://user-images.githubusercontent.com/64041947/219462075-094fa859-581e-4d38-8e72-d44a3aac4568.png)
 ## Mars
 ![pngegg(16)](https://user-images.githubusercontent.com/64041947/219471153-99f189d5-bd2b-4964-bf55-eba41fe2452f.png)
+## The Moon
 ![pngegg(17)](https://user-images.githubusercontent.com/64041947/219471159-00fb0ead-4cf7-4b9b-9647-35924e0e4fce.png)
+## The Sun
 ![pngegg(18)](https://user-images.githubusercontent.com/64041947/219471175-71e04aeb-bb80-4ea3-ac7b-aeb019a54026.png)
+## The Earth
 ![pngegg(19)](https://user-images.githubusercontent.com/64041947/219471180-d2fa11d6-3427-404d-98c9-0b12311725d3.png)
 ![pngegg(20)](https://user-images.githubusercontent.com/64041947/219471182-18bc901d-2794-42bf-a59c-6be9f7725e2e.png)
 ![pngegg(21)](https://user-images.githubusercontent.com/64041947/219471185-db02946b-e53b-402f-89d5-0858a3893b13.png)
