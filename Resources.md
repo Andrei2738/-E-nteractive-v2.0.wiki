@@ -45,9 +45,9 @@
 ![pngegg(35)](https://user-images.githubusercontent.com/64041947/219766307-aacfbd41-08cf-4dd2-8197-8a22df5cf626.png)
 ## Sad Mickey
 ![pngegg(36)](https://user-images.githubusercontent.com/64041947/220157186-cc9750c9-45f6-4b90-91d9-fba0db8298bb.png)
+## Angry Mickey
+![mickey_angry-removebg](https://user-images.githubusercontent.com/64041947/220159727-fca4a94a-f9ad-46ba-ac1f-edbf91066002.png)
 
-Angry Mickey
-![Angry Mickey Mouse](https://user-images.githubusercontent.com/124623575/219464019-585c6e46-ffce-46be-ab3f-9fab2369a1cf.png)
 
 Happy Rapunzel
 ![Happy Rapunzel](https://user-images.githubusercontent.com/124623575/219464069-5aca7bbe-1082-4d09-815c-f6439e6b5368.png)
