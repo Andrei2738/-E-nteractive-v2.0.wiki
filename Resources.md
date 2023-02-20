@@ -41,12 +41,10 @@
 ![pngegg(25)](https://user-images.githubusercontent.com/64041947/219471197-96c32257-e23a-44a6-aeca-b8e33248c9cc.png)
 ## Mercury
 ![pngegg(26)](https://user-images.githubusercontent.com/64041947/219471199-990258b9-f505-40b4-be07-9a41231f7d71.png)
-
-Happy Mickey
+## Happy Mickey
 ![pngegg(35)](https://user-images.githubusercontent.com/64041947/219766307-aacfbd41-08cf-4dd2-8197-8a22df5cf626.png)
-
-
-Sad Mickey
+## Sad Mickey
+![pngegg(36)](https://user-images.githubusercontent.com/64041947/220157186-cc9750c9-45f6-4b90-91d9-fba0db8298bb.png)
 
 Angry Mickey
 ![Angry Mickey Mouse](https://user-images.githubusercontent.com/124623575/219464019-585c6e46-ffce-46be-ab3f-9fab2369a1cf.png)
