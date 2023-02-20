@@ -47,16 +47,13 @@
 ![pngegg(36)](https://user-images.githubusercontent.com/64041947/220157186-cc9750c9-45f6-4b90-91d9-fba0db8298bb.png)
 ## Angry Mickey
 ![mickey_angry-removebg](https://user-images.githubusercontent.com/64041947/220159727-fca4a94a-f9ad-46ba-ac1f-edbf91066002.png)
-
-
-Happy Rapunzel
-![Happy Rapunzel](https://user-images.githubusercontent.com/124623575/219464069-5aca7bbe-1082-4d09-815c-f6439e6b5368.png)
-Sad Rapunzel
-![Sad Rapunzel](https://user-images.githubusercontent.com/124623575/219464116-13841937-400a-4643-93c9-bc155bf57937.png)
-Angry Rapunzel
-![Angry Rapunzel](https://user-images.githubusercontent.com/124623575/219464147-1222a39c-e111-48ed-906f-ce43cfbd2b66.png)
-
-Happy Pikachu
+## Happy Rapunzel
+![pngegg(37)](https://user-images.githubusercontent.com/64041947/220161688-b82efb42-aa7d-4e89-8946-a736cce301c2.png)
+## Sad Rapunzel
+![pngegg(38)](https://user-images.githubusercontent.com/64041947/220162016-caafa543-8da4-4701-8457-c4e009e86461.png)
+## Angry Rapunzel
+![pngegg(39)](https://user-images.githubusercontent.com/64041947/220162161-642ce13b-a540-4c2d-bd63-8b61602c3d2b.png)
+## Happy Pikachu
 ![Happy Pikachu](https://user-images.githubusercontent.com/124623575/219464204-c5661775-dac8-4bb7-86ea-422233bace9c.png)
 Sad Pikachu
 ![Sad Pikachu](https://user-images.githubusercontent.com/124623575/219464245-9805c3ad-f53f-4924-aa33-687e8fd8de2c.png)
