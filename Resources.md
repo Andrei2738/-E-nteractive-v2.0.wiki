@@ -11,10 +11,14 @@
 ![pngegg(11)](https://user-images.githubusercontent.com/64041947/219462024-811c1232-261a-4cb6-a842-23442456dd47.png)
 ## Pikachu 2
 ![pngegg(12)](https://user-images.githubusercontent.com/64041947/219462031-015f6936-a8b8-4db9-9733-75953d733108.png)
-## Solar system cartoon
+## Math - LEVEL ICON 
+
+## Solar system cartoon - LEVEL ICON
 ![pngegg(5)](https://user-images.githubusercontent.com/64041947/219462047-a6593a4c-b40a-47a1-b2b6-839f883bbdf3.png)
-## Waste sorting
+## Waste sorting - LEVEL ICON
 ![pngegg(6)](https://user-images.githubusercontent.com/64041947/219462054-84e8c2f2-496e-4a6d-b570-974c42a0920b.png)
+## Animals - LEVEL ICON
+![pngegg(8)](https://user-images.githubusercontent.com/64041947/220172374-e3872030-cc67-409f-b5cf-2e32cbdf8dd9.png)
 ## Cheeky sun
 ![pngegg(7)](https://user-images.githubusercontent.com/64041947/219462063-1a03bc5a-35f4-444d-b2b2-39c1702d00b0.png)
 ## Math
@@ -63,7 +67,6 @@
 ![pngegg(27)](https://user-images.githubusercontent.com/64041947/220171353-57c0133f-80b2-451c-8388-98bf1e8ac9f5.png)
 ## Little girl recycling 
 ![pngegg(28)](https://user-images.githubusercontent.com/64041947/220171411-57594e02-7f36-47f9-9939-6fa2e5e0f0a6.png)
-
 ## Trashcan for Plastic
 ![Trashcan for Plastic](https://user-images.githubusercontent.com/124623575/219464381-f0891715-8b46-4e98-838d-76d85e360a0e.png)
 ## Trashcan for Paper
@@ -82,4 +85,12 @@
 ![Metal Screw](https://user-images.githubusercontent.com/124623575/219467088-ae8e4651-5edf-4b79-b1fb-27d527ae665a.png)
 ## Metal Spring
 ![Metal Spring](https://user-images.githubusercontent.com/124623575/219467124-1bdb3d8e-f78b-46fb-90a1-cbb44724484e.png)
+## Lion 
+![pngegg(29)](https://user-images.githubusercontent.com/64041947/220171673-e1b43d93-d056-49bc-840b-ac1f04b5ee3e.png)
+## Snake 
+![pngegg(30)](https://user-images.githubusercontent.com/64041947/220171750-d4274e77-eee4-4b67-b431-942ad217b762.png)
+## Chimp 
+![pngegg(31)](https://user-images.githubusercontent.com/64041947/220171834-40eeb12e-afc2-41ba-87b4-6e77e1268947.png)
+## Elephant 
+![pngegg(33)](https://user-images.githubusercontent.com/64041947/220171892-352f3bbb-9f45-4f18-ad70-2f6f3ac0602b.png)
 
