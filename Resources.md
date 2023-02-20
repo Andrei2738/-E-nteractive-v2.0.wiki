@@ -54,7 +54,8 @@
 ## Angry Rapunzel
 ![pngegg(39)](https://user-images.githubusercontent.com/64041947/220162161-642ce13b-a540-4c2d-bd63-8b61602c3d2b.png)
 ## Happy Pikachu
-![Happy Pikachu](https://user-images.githubusercontent.com/124623575/219464204-c5661775-dac8-4bb7-86ea-422233bace9c.png)
+![pngegg(40)](https://user-images.githubusercontent.com/64041947/220162497-431c26f9-58a3-45b2-a22d-8554c28c90a0.png)
+
 Sad Pikachu
 ![Sad Pikachu](https://user-images.githubusercontent.com/124623575/219464245-9805c3ad-f53f-4924-aa33-687e8fd8de2c.png)
 Angry Pikachu
