@@ -18,7 +18,7 @@
 ## Waste sorting - LEVEL ICON
 ![pngegg(6)](https://user-images.githubusercontent.com/64041947/219462054-84e8c2f2-496e-4a6d-b570-974c42a0920b.png)
 ## Animals - LEVEL ICON
-![pngegg(8)](https://user-images.githubusercontent.com/64041947/220172374-e3872030-cc67-409f-b5cf-2e32cbdf8dd9.png)
+![pngegg(34)](https://user-images.githubusercontent.com/64041947/220175260-f63fec8e-0dab-44b7-b310-e48747f1b846.png)
 ## Cheeky sun
 ![pngegg(7)](https://user-images.githubusercontent.com/64041947/219462063-1a03bc5a-35f4-444d-b2b2-39c1702d00b0.png)
 ## Mars
