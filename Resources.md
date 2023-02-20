@@ -59,6 +59,11 @@
 ![pngegg(41)](https://user-images.githubusercontent.com/64041947/220169254-ec9b70b1-2220-428e-aef5-286a3b06bcd9.png)
 ## Angry Pikachu
 ![Angry Pikachu](https://user-images.githubusercontent.com/124623575/219464273-fb84921e-bdc3-4845-a78f-a90ccbb2d4dd.png)
+## Colored bins
+![pngegg(27)](https://user-images.githubusercontent.com/64041947/220171353-57c0133f-80b2-451c-8388-98bf1e8ac9f5.png)
+## Little girl recycling 
+![pngegg(28)](https://user-images.githubusercontent.com/64041947/220171411-57594e02-7f36-47f9-9939-6fa2e5e0f0a6.png)
+
 ## Trashcan for Plastic
 ![Trashcan for Plastic](https://user-images.githubusercontent.com/124623575/219464381-f0891715-8b46-4e98-838d-76d85e360a0e.png)
 ## Trashcan for Paper
