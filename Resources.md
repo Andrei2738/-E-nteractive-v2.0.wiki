@@ -91,4 +91,9 @@
 ![pngegg(31)](https://user-images.githubusercontent.com/64041947/220171834-40eeb12e-afc2-41ba-87b4-6e77e1268947.png)
 ## Elephant 
 ![pngegg(33)](https://user-images.githubusercontent.com/64041947/220171892-352f3bbb-9f45-4f18-ad70-2f6f3ac0602b.png)
-
+Pikachu background
+![WhatsApp Image 2023-02-21 at 21 14 35](https://user-images.githubusercontent.com/124623575/220439428-b9bc19df-7f97-4865-abad-478c30b8c543.jpeg)
+Rapunzel background
+![WhatsApp Image 2023-02-21 at 21 14 36 (1)](https://user-images.githubusercontent.com/124623575/220439475-4d58ff56-ed63-4860-a159-77286d77e735.jpeg)
+Mickey Mouse background
+![WhatsApp Image 2023-02-21 at 21 14 36](https://user-images.githubusercontent.com/124623575/220439519-22829104-fa2f-4faa-96ed-00534678c9bc.jpeg)
