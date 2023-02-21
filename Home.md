@@ -3,7 +3,7 @@ Welcome to the -E-nteractive-v2.0 wiki!
 ## Game outline
 The team's target is to carry out the project in roughly 3 sprints.
  
-* The goal is to develop a game aimed for 5-7 yrs. old children (equivalent to pre-school level) and to adapt the requirements to their knowledge and capabilities
+* The goal is to develop a game aimed for 5-7 yrs. old children (equivalent to pre-school level) and to adapt the requirements to their knowledge and capabilities.
 
 * The game can be played by the user and does not require reading or writing skills - except for maybe typing their name which is required before the game starts. Touching a button of interest will trigger the start of the action. The screen is then refreshed once each level is completed. 
 
