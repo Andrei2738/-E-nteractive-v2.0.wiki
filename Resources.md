@@ -104,8 +104,9 @@ Glass Bottle
 Broken Glass 
 ![Broken Glass Pieces](https://user-images.githubusercontent.com/124623575/221235100-e71fa986-9dfb-4a99-93c5-df0f142d0e7c.png)
 Pieces
-Rainbow level icon
-![Rainbow level](https://user-images.githubusercontent.com/124623575/221244527-838f6fd2-baa7-4ac4-8577-bf7caae4e598.png)
-Farm Animals level icon
-![Animals level](https://user-images.githubusercontent.com/124623575/221244622-521a0b8b-7823-4bd4-8d9d-4d7fcd80aa03.png)
 
+Colours Level
+![Colours Level](https://user-images.githubusercontent.com/124623575/221246674-d1fe65a8-e0fc-40de-918c-64f65d2efa8b.png)
+
+Animals Level
+![Farm Animals level](https://user-images.githubusercontent.com/124623575/221246711-26163bb8-1c9b-4598-9a1f-c483a63d7580.png)
