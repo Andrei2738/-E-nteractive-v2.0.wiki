@@ -1,4 +1,5 @@
-`*,
+```
+*,
 *::before,
 *::after {
   box-sizing: border-box;
@@ -175,5 +176,4 @@ body {
   background-color: transparent;
   z-index: 1000;
 }
-
-`
+```
