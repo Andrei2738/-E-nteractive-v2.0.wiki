@@ -13,36 +13,10 @@
 ![pngegg(12)](https://user-images.githubusercontent.com/64041947/219462031-015f6936-a8b8-4db9-9733-75953d733108.png)
 ## Math - LEVEL ICON 
 ![pngegg(8)](https://user-images.githubusercontent.com/64041947/219462075-094fa859-581e-4d38-8e72-d44a3aac4568.png)
-## Solar system cartoon - LEVEL ICON
-![pngegg(5)](https://user-images.githubusercontent.com/64041947/219462047-a6593a4c-b40a-47a1-b2b6-839f883bbdf3.png)
 ## Waste sorting - LEVEL ICON
 ![pngegg(6)](https://user-images.githubusercontent.com/64041947/219462054-84e8c2f2-496e-4a6d-b570-974c42a0920b.png)
 ## Animals - LEVEL ICON
 ![pngegg(34)](https://user-images.githubusercontent.com/64041947/220175260-f63fec8e-0dab-44b7-b310-e48747f1b846.png)
-## Cheeky sun
-![pngegg(7)](https://user-images.githubusercontent.com/64041947/219462063-1a03bc5a-35f4-444d-b2b2-39c1702d00b0.png)
-## Mars
-![pngegg(16)](https://user-images.githubusercontent.com/64041947/219471153-99f189d5-bd2b-4964-bf55-eba41fe2452f.png)
-## The Moon
-![pngegg(17)](https://user-images.githubusercontent.com/64041947/219471159-00fb0ead-4cf7-4b9b-9647-35924e0e4fce.png)
-## The Sun
-![pngegg(18)](https://user-images.githubusercontent.com/64041947/219471175-71e04aeb-bb80-4ea3-ac7b-aeb019a54026.png)
-## The Earth
-![pngegg(19)](https://user-images.githubusercontent.com/64041947/219471180-d2fa11d6-3427-404d-98c9-0b12311725d3.png)
-## Venus 
-![pngegg(20)](https://user-images.githubusercontent.com/64041947/219471182-18bc901d-2794-42bf-a59c-6be9f7725e2e.png)
-## Saturn
-![pngegg(21)](https://user-images.githubusercontent.com/64041947/219471185-db02946b-e53b-402f-89d5-0858a3893b13.png)
-## Uranus
-![pngegg(22)](https://user-images.githubusercontent.com/64041947/219471187-ae0403c3-34d6-452e-b567-9587553fceec.png)
-## Jupiter
-![pngegg(23)](https://user-images.githubusercontent.com/64041947/219471190-8a241f66-9e43-4da0-b274-f885043c7f76.png)
-## Pluto
-![pngegg(24)](https://user-images.githubusercontent.com/64041947/219471195-003a61b0-2949-4f22-86a1-edb4925dc7be.png)
-## Neptune
-![pngegg(25)](https://user-images.githubusercontent.com/64041947/219471197-96c32257-e23a-44a6-aeca-b8e33248c9cc.png)
-## Mercury
-![pngegg(26)](https://user-images.githubusercontent.com/64041947/219471199-990258b9-f505-40b4-be07-9a41231f7d71.png)
 ## Happy Mickey
 ![pngegg(35)](https://user-images.githubusercontent.com/64041947/219766307-aacfbd41-08cf-4dd2-8197-8a22df5cf626.png)
 ## Sad Mickey
@@ -117,3 +91,49 @@ Animals Level
 ![WhatsApp_Image_2023-02-27_at_21 09 55-removebg-preview](https://user-images.githubusercontent.com/64041947/221662094-8e4ad9ff-c317-41e0-ab6c-8ab6b2b27cf3.png)
 ![WhatsApp_Image_2023-02-27_at_21 09 56__1_-removebg-preview](https://user-images.githubusercontent.com/64041947/221662095-52ab98d8-ac43-498d-bb18-74356b14fdd6.png)
 ![WhatsApp_Image_2023-02-27_at_21 09 56-removebg-preview](https://user-images.githubusercontent.com/64041947/221662098-e6ce57e2-51ee-4ea7-aa3b-d0f97a1c05dd.png)
+
+## AI generated backgrounds
+
+![a_painting_of_a_blackboard_a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221666800-e48ec5b4-40bf-4b34-8b8b-3815d3017ff9.png)
+![a_painting_of_a_blackboard_a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221666815-de0cebbd-b84a-4d1b-925c-d7c49a11708b.png)
+![a_painting_of_a_fairy_land_with_a_castle_in_the_background__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__storybook_illustration_include_rapunzel](https://user-images.githubusercontent.com/64041947/221666822-e28ad638-1a9b-45c5-8c22-5e55ac7f74f6.png)
+![a_painting_of_a_fairy_land_with_a_castle_in_the_background__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__storybook_illustration_include_rapunzel(1)](https://user-images.githubusercontent.com/64041947/221666873-3ed9b621-e4d4-4547-b749-6fe229a7dd8c.png)
+![a_painting_of_a_fairy_land_with_a_castle_in_the_background__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__storybook_illustration_include_rapunzel(2)](https://user-images.githubusercontent.com/64041947/221666894-5bb6f699-8917-44f7-a191-33d74d308602.png)
+![a_painting_of_a_fairy_land_with_a_castle_in_the_background__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__storybook_illustration](https://user-images.githubusercontent.com/64041947/221666900-a613601d-6bac-4e60-9ded-962702af297d.png)
+![a_painting_of_a_fairy_land_with_a_castle_in_the_background__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__storybook_illustration(1)](https://user-images.githubusercontent.com/64041947/221666907-7e75c938-09ea-45c4-9409-c378a9e34ee2.png)
+![a_painting_of_a_fairy_land_with_a_castle_in_the_background__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__storybook_illustration(2)](https://user-images.githubusercontent.com/64041947/221666913-d4042467-fa53-4cfe-8edb-196c67a0da36.png)
+![a_painting_of_a_fairy_land_with_birds_and_butterflies__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__storybook_illustration_include_rapunzel](https://user-images.githubusercontent.com/64041947/221666921-cd7dc6fe-74f4-4bc2-a66a-5b485df341e3.png)
+![a_painting_of_a_fairy_land_with_birds_and_butterflies__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__storybook_illustration_include_rapunzel(1)](https://user-images.githubusercontent.com/64041947/221666928-ae3877b6-bc95-462e-a39c-9cc1a2e5c09f.png)
+![a_painting_of_a_fairy_land_with_birds_and_butterflies__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__storybook_illustration_include_rapunzel(2)](https://user-images.githubusercontent.com/64041947/221666931-4e2ec64d-a36b-4eca-a5e1-1ac64f28734b.png)
+![a_painting_of_a_fairy_land_with_birds_and_butterflies__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__sunny_storybook_illustration_](https://user-images.githubusercontent.com/64041947/221666935-e80c9cdc-48ed-4b6f-b9f8-b40cf2c52a40.png)
+![a_painting_of_a_fairy_land_with_birds_and_butterflies__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__sunny_storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221666941-b7092ef9-97a4-4897-a2db-d47878b8bc04.png)
+![a_painting_of_a_fairy_land_with_birds_and_butterflies__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner__fantasy_art__fantasy__enchanting__sunny_storybook_illustration_(2)](https://user-images.githubusercontent.com/64041947/221666946-9521c628-6c3d-4e7f-ac14-f5d571c20acf.png)
+![a_painting_of_a_farm_during_nighttime_a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221666951-5be80b45-ab82-44ef-b638-d6353c5fda37.png)
+![a_painting_of_a_farm_during_nighttime_a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221666957-023cd1f1-355f-45bf-8579-8fe37e5ccddd.png)
+![a_painting_of_a_farm_during_nighttime_a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(2)](https://user-images.githubusercontent.com/64041947/221666962-a5244b56-c6b0-48cf-9b7c-2002d111ef95.png)
+![a_painting_of_a_farm_during_nighttime_a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(3)](https://user-images.githubusercontent.com/64041947/221666967-b694f657-6e4d-4e09-ad88-097c31b69268.png)
+![a_painting_of_a_farm_during_nighttime_a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(4)](https://user-images.githubusercontent.com/64041947/221666971-41ffcff3-1068-4b11-be0e-e751ba3905ef.png)
+![a_painting_of_a_farm_during_nighttime_a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(5)](https://user-images.githubusercontent.com/64041947/221666982-8177dcf1-faa4-4c02-93d1-7ea309bcb241.png)
+![a_painting_of_a_farm_during_nighttime_a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(6)](https://user-images.githubusercontent.com/64041947/221666990-ff82a1d2-8316-469b-9c3c-d984102ea973.png)
+![a_painting_of_an_eschimo_building_an_igloo_city_of_very_big_square_ice_blocks_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221666995-24d8594e-0e8c-452f-9859-be4c3eaaef21.png)
+![a_painting_of_an_eschimo_building_an_igloo_city_of_very_big_square_ice_blocks_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221667005-8d992297-6382-47d8-bb3d-337998825e2b.png)
+![a_painting_of_an_eschimo_building_an_igloo_of_very_big_square_ice_blocks_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221667014-539fef0d-d179-443c-99a2-00ac9020f5a7.png)
+![a_painting_of_an_eschimo_building_an_igloo_of_very_big_square_ice_blocks_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221667021-fe6e8051-d6a6-4d75-be1b-5a1a3abc6d4e.png)
+![a_painting_of_an_eschimo_building_an_igloo_of_very_big_square_ice_blocks_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(2)](https://user-images.githubusercontent.com/64041947/221667030-a2103402-3d3b-408c-a9ae-54f5c9d77a8e.png)
+![a_painting_of_an_igloo_half_built_of_very_big_square_ice_blocks_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221667034-9a665507-c855-483e-84aa-a93d113e3da2.png)
+![a_painting_of_an_igloo_half_built_of_very_big_square_ice_blocks_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221667040-c41ce059-d33b-472e-9828-10bb649f462e.png)
+![a_painting_of_deserted_cracked_soil_desert_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221667053-325f81dd-edab-4f33-b9f1-41a9576e9975.png)
+![a_painting_of_deserted_cracked_soil_desert_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221667063-74d15a88-9e96-48a0-a249-0ac026713e7f.png)
+![a_painting_of_deserted_cracked_soil_desert_with_abundant_vegetation_on_it_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221667077-f4ef6b74-91d3-401d-8dce-cf43e5b5dc3e.png)
+![a_painting_of_deserted_cracked_soil_desert_with_some_vegetation_on_it_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221667086-748f0e1e-75a6-467a-968f-2128606d0bd0.png)
+![a_painting_of_deserted_cracked_soil_desert_with_some_vegetation_on_it_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221667103-d3a861b6-5ca3-4419-8fcc-3d7b86652d98.png)
+![a_painting_of_deserted_cracked_soil_desert_with_waste_on_it_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221667111-10a1dc92-094f-4d46-b913-d89c178513c0.png)
+![a_painting_of_deserted_cracked_soil_desert_with_waste_on_it_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221667124-b695e5d1-8383-416e-acf5-50ca776f8abb.png)
+![a_painting_of_fairy_fields_with_birds_and_butterflies_and_sun__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221667129-c71be27f-9056-4dfe-bfbb-2fa56e12ac50.png)
+![a_painting_of_fairy_fields_with_birds_and_butterflies_and_sun__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221667141-a2798cea-1f04-47a4-af83-1ab521953a54.png)
+![a_painting_of_fairy_fields_with_birds_and_butterflies_and_sun__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(2)](https://user-images.githubusercontent.com/64041947/221667148-206163d5-d67a-4572-8249-468d3b1d7547.png)
+![a_painting_of_fairy_fields_with_birds_and_butterflies_and_sun_and_large_blue_sky__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_](https://user-images.githubusercontent.com/64041947/221667156-c9f683ac-89a3-4bdd-a28a-4f0035a4dc28.png)
+![a_painting_of_fairy_fields_with_birds_and_butterflies_and_sun_and_large_blue_sky__a_detailed_matte_painting_by_Thomas_Kinkade__shutterstock_contest_winner___enchanting___storybook_illustration_(1)](https://user-images.githubusercontent.com/64041947/221667170-ca02dbb1-98f8-45a7-9814-06f57f581980.png)
+![sharp_painting_of_happy_sunny_forest_and_castle_in_purple_and_blue](https://user-images.githubusercontent.com/64041947/221667183-37d8ed6a-7f7c-408f-b178-cfd47d623be0.png)
+![sharp_painting_of_happy_sunny_forest_and_castle_in_purple_and_blue(1)](https://user-images.githubusercontent.com/64041947/221667197-a118412a-ce25-4795-a614-43194d864c13.png)
+![sharp_painting_of_happy_sunny_forest_and_castle_in_purple_and_blue(2)](https://user-images.githubusercontent.com/64041947/221667220-4a41e3ae-f83e-4624-8343-3345b2f8a0f3.png)
