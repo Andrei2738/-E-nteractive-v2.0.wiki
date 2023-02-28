@@ -152,4 +152,6 @@ Animals Level
 ![sharp_painting_of_happy_sunny_forest_and_castle_in_purple_and_blue(2)](https://user-images.githubusercontent.com/64041947/221667220-4a41e3ae-f83e-4624-8343-3345b2f8a0f3.png)
 
 ![pngegg(60)-overlay](https://user-images.githubusercontent.com/64041947/221932496-73bea3cc-69ff-430e-8c26-475a378b9e9e.png)
+![pngegg(60)-overlay(3)](https://user-images.githubusercontent.com/64041947/221933015-162fd22c-c13a-4fe0-9eb7-0d44891f7150.png)
+
 
