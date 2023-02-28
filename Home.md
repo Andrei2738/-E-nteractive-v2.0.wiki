@@ -13,7 +13,7 @@ The game contains different challenges which unfold by passing from one level to
 * civic education (recycling)
 * identifying farm animals and the way they sound
 
-## ⚙️ From Backlog to Development
+## ⚙️ Backlog to Development
 The team will use periodic iterations and distribute their work on three sprints where each sprint runs across three work days. The team will meet on a daily basis to update each other and plan the next steps. The progress is documented both on Wiki GitHub and Trello. 
 
 ## ⚙️ In progress
