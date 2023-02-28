@@ -10,6 +10,10 @@
 
 > https://pixabay.com/sound-effects/
 
+> → **AI image generation:** 
+
+> https://app.freewayml.com/studio
+
 > ## FRONT PAGE kids
 ![pngegg](https://user-images.githubusercontent.com/64041947/219461991-9d45bf3e-8cf5-47de-bd8c-82fec73cb120.png)
 ## FRONT PAGE Mickey Mouse
