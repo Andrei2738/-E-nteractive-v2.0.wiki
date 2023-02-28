@@ -7,7 +7,7 @@ The team's target is to carry out the project in roughly 3 sprints.
 
 * The game can be played by the user and does not require reading or writing skills - except for maybe typing their name which is required before the game starts. Touching a button of interest will trigger the start of the action. The screen is then refreshed once each level is completed. 
 
-The game contains different challenges which unfold by passing from one level to another. Each level corresponds to a preschool subject, e.g. 
+The game contains different challenges which unfold by passing from one level to another. Each level corresponds to a preschool subject, e.g.: 
 * basic addition
 * sorting the rainbow colours in the right order
 * civic education (recycling)
