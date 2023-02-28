@@ -1,9 +1,10 @@
 > → **upload image with flask:** https://pythonbasics.org/flask-upload-file/
 
-→ **create a simple controllable element with javascript:** https://www.fwait.com/how-to-move-an-object-with-arrow-keys-in-javascript/
+> → **create a simple controllable element with javascript:** https://www.fwait.com/how-to-move-an-object-with-arrow-keys-in-javascript/
 
-→ **download sound effects:** https://pixabay.com/sound-effects/
-## FRONT PAGE kids
+> → **download sound effects:** https://pixabay.com/sound-effects/
+
+> ## FRONT PAGE kids
 ![pngegg](https://user-images.githubusercontent.com/64041947/219461991-9d45bf3e-8cf5-47de-bd8c-82fec73cb120.png)
 ## FRONT PAGE Mickey Mouse
 ![pngegg(9)](https://user-images.githubusercontent.com/64041947/219462008-08d92e38-05bf-421b-bd8a-14381e5b4ce4.png)
