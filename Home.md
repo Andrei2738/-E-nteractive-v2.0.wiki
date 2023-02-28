@@ -1,4 +1,4 @@
-Welcome to the -E-nteractive-v2.0 wiki!
+Welcome to the E-nteractive-v.2.0 wiki!
 
 ## Game outline
 The team's target is to carry out the project in roughly 3 sprints.
@@ -8,10 +8,10 @@ The team's target is to carry out the project in roughly 3 sprints.
 * The game can be played by the user and does not require reading or writing skills - except for maybe typing their name which is required before the game starts. Touching a button of interest will trigger the start of the action. The screen is then refreshed once each level is completed. 
 
 The game contains different challenges which unfold by passing from one level to another. Each level corresponds to a preschool subject, e.g. 
-* basic addition and subtraction 
-* identifying celestial bodies in the Solar System
-* civic education (recycling, nature wellbeing awareness)
-* identifying wild animals and the way they sound
+* basic addition
+* sorting the rainbow colours in the right order
+* civic education (recycling)
+* identifying farm animals and the way they sound
 
 ## From Backlog to Development
 The team will use periodic iterations and distribute their work on three sprints where each sprint runs across three work days. The team will meet on a daily basis to update each other and plan the next steps. The progress is documented both on Wiki GitHub and Trello. 
