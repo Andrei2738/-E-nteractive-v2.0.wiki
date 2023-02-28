@@ -22,8 +22,6 @@
 ![pngegg(10)](https://user-images.githubusercontent.com/64041947/219462019-94282b10-6b8a-4bbf-bff9-7e7d3b542ed6.png)
 ## FRONT PAGE Pikachu
 ![pngegg(11)](https://user-images.githubusercontent.com/64041947/219462024-811c1232-261a-4cb6-a842-23442456dd47.png)
-## Pikachu 2
-![pngegg(12)](https://user-images.githubusercontent.com/64041947/219462031-015f6936-a8b8-4db9-9733-75953d733108.png)
 ## Math - LEVEL ICON 
 ![pngegg(8)](https://user-images.githubusercontent.com/64041947/219462075-094fa859-581e-4d38-8e72-d44a3aac4568.png)
 ## Waste sorting - LEVEL ICON
