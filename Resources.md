@@ -12,4 +12,13 @@
 
 > → **AI image generation:** 
 
-> https://app.freewayml.com/studio
+> https://app.freewayml.com/studio 
+
+![pngegg(62)-overlay](https://user-images.githubusercontent.com/64041947/221942128-95e37b11-742d-4bde-be59-bdeb45c3df82.png)
+
+![pngegg(62)-overlay(1)](https://user-images.githubusercontent.com/64041947/221942170-d47acd92-9c26-45b2-b986-940791065cc9.png)
+
+![pngegg(62)-overlay(2)](https://user-images.githubusercontent.com/64041947/221942278-e2fe67e2-6a83-4867-86cd-fb15b7e06b1b.png)
+
+
+
