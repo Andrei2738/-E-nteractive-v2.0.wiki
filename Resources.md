@@ -1,30 +1,34 @@
-> → **advanced text-to-speech with multiple voices:**
+LINKS USED IN THE MAKING OF THIS PROJECT:
 
-> https://play.ht
-
-> → **css tricks:**
+> → **CSS tricks:**
 
 > https://css-tricks.com 
 
-> → **upload image with flask:** 
+> → **Upload image with flask:** 
 
 > https://pythonbasics.org/flask-upload-file/
 
-> → **create a simple controllable element with javascript:** 
+> → **Create a simple controllable element with javascript:** 
 
 > https://www.fwait.com/how-to-move-an-object-with-arrow-keys-in-javascript/
 
-> → **download sound effects:** 
+> → **Download sound effects:** 
 
 > https://pixabay.com/sound-effects/
-
-> → **AI image generation:** 
-
-> https://app.freewayml.com/studio 
 
 > → **Flask documentation:** 
 
 > https://flask.palletsprojects.com/en/2.2.x/
+
+> → **DallE Alternative:** 
+
+> https://stablediffusionweb.com/#demo
+
+> https://app.freewayml.com/studio 
+
+> → **Audio resources for Text to Speech:** 
+
+> https://play.ht
 
 **PROMPT GIVEN TO CHAT GPT TO ASSIST WITH PROGRAMMING:**
 
