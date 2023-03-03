@@ -18,6 +18,11 @@
 
 > https://app.freewayml.com/studio 
 
+> → **Flask documentation:** 
+
+> https://flask.palletsprojects.com/en/2.2.x/
+
+
 ![pngegg(62)-overlay](https://user-images.githubusercontent.com/64041947/221942128-95e37b11-742d-4bde-be59-bdeb45c3df82.png)
 
 ![pngegg(62)-overlay(1)](https://user-images.githubusercontent.com/64041947/221942170-d47acd92-9c26-45b2-b986-940791065cc9.png)
