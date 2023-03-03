@@ -1,3 +1,7 @@
+> → **css tricks:**
+
+> https://css-tricks.com 
+
 > → **upload image with flask:** 
 
 > https://pythonbasics.org/flask-upload-file/
